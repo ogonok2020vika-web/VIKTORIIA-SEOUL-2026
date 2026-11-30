@@ -1,0 +1,6 @@
+{
+  "name": "What Does SEOUL Mean?",
+  "description": "An interactive Korean word origin story and O/X myth-or-fact quiz exploring why SEOUL (서울) has no Chinese characters and literally means Capital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
